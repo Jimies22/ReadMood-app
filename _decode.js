@@ -1,0 +1,1 @@
+const fs=require("fs");const b=fs.readFileSync("_checkin.b64","utf8");fs.writeFileSync("src/screens/CheckInScreen.tsx",Buffer.from(b,"base64").toString("utf8"));console.log("Done",fs.statSync("src/screens/CheckInScreen.tsx").size);
